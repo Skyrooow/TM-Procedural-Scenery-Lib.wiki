@@ -4,8 +4,8 @@ The base setup requires 2 collections, one with the landscape and one with the r
 All the meshes in the same collections as the route will be used to cut the landscape and create connection with it. So, you can create a mother collection, in which there will be a collection with meshes that will deform AND cut the landscape, and another collection only for meshes used to deform the landscape:
 
 <div display="flex" align-items="center" justify-content="space-around"
-  <img width="100%" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4849e223-692b-4fdc-885e-f0fa8fe1d419">
-  <img width="100%" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4ada8260-71c1-4c67-981d-c0123918fe48">
+  <img width="50%" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4849e223-692b-4fdc-885e-f0fa8fe1d419">
+  <img width="50%" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4ada8260-71c1-4c67-981d-c0123918fe48">
 </div>
 
 ## Route
