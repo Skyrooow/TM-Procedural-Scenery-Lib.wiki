@@ -12,6 +12,7 @@ All the meshes in the same collections as the route will be used to cut the land
   <img style="max-width: 100%; height: auto;" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/40e76e0b-b2df-441a-b027-13ce2c6f9cbd">
   <figcaption>RM_Circle and RM_Route will deform the landscape but only RM_Route will cut it.</figcaption>
 </figure>
+<div style="clear: both;"></div>
 
 ## Route
 The route can be imported from Trackmania via common method (ninja ripper), or it can be created in blender (i.e using TM_Road_From_Curve modifier).
