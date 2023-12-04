@@ -1,4 +1,4 @@
-# Content
+# Library content
 The blender library contains different assets sorted in the asset catalog as following:
 * TM Procedural Scenery
   * Demos
