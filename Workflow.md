@@ -3,7 +3,7 @@
 The base setup requires 2 collections, one with the landscape and one with the route and other meshes that can be used to deform the landscape, I call them influencers.
 All the meshes in the same collections as the route will be used to cut the landscape and create connection with it. So, you can create a mother collection, in which there will be a collection with meshes that will deform AND cut the landscape, and another collection only for meshes used to deform the landscape:
 
-<div style="width: 50%;">
+<div style="float: left;">
   <figure style="text-align: center; margin: 0;">
     <img style="max-width: 100%; height: auto;" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/bea516bf-7135-48ee-be92-26a3a6f60677">
     <figcaption>RM_Circle and RM_Route will deform and cut the landscape.</figcaption>
