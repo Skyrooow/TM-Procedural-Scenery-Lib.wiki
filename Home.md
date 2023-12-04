@@ -1,5 +1,5 @@
 # Content
-The blend file contains different assets sorted in the asset catalog as following:
+The blender library contains different assets sorted in the asset catalog as following:
 * TM Procedural Scenery
   * Demos
     * 3 demos of the geometry nodes in use
