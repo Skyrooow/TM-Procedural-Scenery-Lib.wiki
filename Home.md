@@ -9,10 +9,13 @@ The blender library contains different assets sorted in the asset catalog as fol
     * Decohill materials with the same render as in-game (alpha painting)
     * Road materials used in the demos
   * Modifiers
-    * TM_Generate_Grid
-    * TM_Procedural_Landscape
-    * TM_Landscape_Flush_With_Route
-    * TM_Road_From_Curve
+    * Landscape
+      * TM_Disable_Influencer
+      * TM_Generate_Grid
+      * TM_Landscape_Flush_With_Route
+      * TM_Procedural_Landscape
+    * Road
+      * TM_Road_From_Curve
     * Utils
       * TM_Show_Vertex_Alpha
 
