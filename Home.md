@@ -1,6 +1,2 @@
-# TM_Procedural_Scenery_Lib wiki
-
-## Installation & Content summary
-## Guides
-## References manual
+- [Installation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/Installation)
 
