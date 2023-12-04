@@ -6,13 +6,13 @@ All the meshes in the same collections as the route will be used to cut the land
 <div style="display: flex;">
 
   <figure>
-    <img width="100" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/bea516bf-7135-48ee-be92-26a3a6f60677" alt="Scene-1">
-    <figcaption>RM_Circle and RM_Route will deform and cut the landscape.</figcaption>
+    <img width="80" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/bea516bf-7135-48ee-be92-26a3a6f60677" alt="Scene-1">
+    <figcaption width="20">RM_Circle and RM_Route will deform and cut the landscape.</figcaption>
   </figure>
 
   <figure>
-    <img width="100" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/40e76e0b-b2df-441a-b027-13ce2c6f9cbd" alt="Scene-2">
-    <figcaption>RM_Circle and RM_Route will deform the landscape but only RM_Route will cut it.</figcaption>
+    <img width="80" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/40e76e0b-b2df-441a-b027-13ce2c6f9cbd" alt="Scene-2">
+    <figcaption width="20">RM_Circle and RM_Route will deform the landscape but only RM_Route will cut it.</figcaption>
   </figure>
 
 </div>
