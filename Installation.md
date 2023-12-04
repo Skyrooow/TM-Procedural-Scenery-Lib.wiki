@@ -1,6 +1,8 @@
 1.	Extract the downloaded zip and drop the “_TM_ProceduralScenery” anywhere on your drive, but not inside an existing blender library folder. I.E you can drop it in the same root folder of the “_BlenderAssets” folder “%USERPROFILE%\Documents\Trackmania\Items\”:
 
-![Installation-1](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4849e223-692b-4fdc-885e-f0fa8fe1d419){ width="500" height="auto" style="display: block; margin: 0 auto" }
+<p align="center">
+  <img width="500" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/4849e223-692b-4fdc-885e-f0fa8fe1d419">
+</p>
 
 2.	Open blender and add the library folder (Edit -> Preferences -> File Paths -> Asset Libraries):
 
