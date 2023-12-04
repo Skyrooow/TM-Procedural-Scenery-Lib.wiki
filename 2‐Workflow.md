@@ -1,4 +1,5 @@
 # Step 0: Prerequisites
+
 ## Scene
 The base setup requires 2 collections, one with the landscape and one with the route and other meshes that can be used to deform the landscape, I call them *influencers*.
 All the meshes in the same collections as the route will be used to cut the landscape and create connection with it. So, you can create a mother collection, in which there will be a collection with meshes that will deform AND cut the landscape, and another collection only for meshes used to deform the landscape:
@@ -12,6 +13,9 @@ RM_Circle and RM_Route will deform and cut the landscape. | RM_Circle and RM_Rou
 ## Route
 The route can be imported from Trackmania via common method (ninja ripper), or it can be created in blender (i.e using TM_Road_From_Curve modifier).
 Ensure your route is perfectly cleaned, there should be only the surface, no micro faces left on the borders (if there are some, you'll be able to spot them by looking at the way the landscape is deformed)
+<br />
+<br />
+
 
 # Step 1: add a grid
 **If you have already an existing landscape, skip this step.**
@@ -28,6 +32,9 @@ You can drag & drop one of your choices in your scene.
 ### Can I sculpt or edit this grid by hand?
 Yes, to do so, you first need to apply the modifier of the grid (top right of the modifier panel drop down menu).
 Try to keep the grid topology, so deform the landscape only on the Z axis, and don't dissolve or delete vertices at this step.
+<br />
+<br />
+
 
 # Step 2: Create the landscape
 **If you have already sculpted / modeled your landscape, you can follow the same steps, but don't select a generation preset (leave it 0) and ignore related settings. You'll only need to enable landscape influence and distant LODs.**
@@ -69,6 +76,9 @@ Now you can select a landscape generation preset and edit the next settings:
 
 ## Optional
 You can apply the modifier to make the changes real (previous modifiers must be applied before). If you want to edit the landscape manually, it is mandatory.
+<br />
+<br />
+
 
 # Step 3: Connect the landscape with the route
 On the previously generated landscape (or on your custom landscape), you can now add TM_Landscape_Flush_With_Route modifier by drag & drop from the asset library (It should go below the previous modifiers in the modifiers panel).
@@ -77,6 +87,9 @@ On the previously generated landscape (or on your custom landscape), you can now
 - Toggle Show only borders or Wireframe view to have a different visibility if needed.
 
 You can also apply the modifier to make the changes real (previous modifiers must be applied before) and go on editing your landscape.
+<br />
+<br />
+
 
 # Exporting:
 - You can export the landscape without applying the modifiers. To do that, you’ll need to list all used materials in the material list panel of the object. So, if you have 3 different Altitude based materials, you must add them all (index 0 should be material 0, index 1 is material 1 and index 2 is material 2). If you have the same material in multiple input of the modifiers, you only need to add it once in the material list.
