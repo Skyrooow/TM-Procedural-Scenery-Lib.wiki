@@ -23,7 +23,7 @@ To use all the modifiers from the library, you can open a new blender file and g
   <img width="500" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/03b2abbc-4570-42d0-be95-7cb44aba8370">
 </p> 
 
-Then just drag & drop any modifier on an existing mesh in the viewport. See [Workflow](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/Workflow-guide) to have a better explanation for their application.
+Then just drag & drop any modifier on an existing mesh in the viewport. See [Workflow](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/Workflow) to have a better explanation for their application.
 
 
 
