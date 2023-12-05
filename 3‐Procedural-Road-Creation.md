@@ -16,8 +16,8 @@ Then you can edit curve tilt for each control point by opening the top right “
 You can bend the generated road using the “Radius” value of control points:
 1. Open the top right panel and select a control point in the curve.
 2. Set a value between 0 and 2.
-  - < 1 concave road
-  - 1   flat road
-  - \> 1 convex road (bump)
+   - < 1 concave road
+   - 1   flat road
+   - \> 1 convex road (bump)
 
 Don’t go over 2, it would raise the bending propagation.
