@@ -3,7 +3,7 @@ This tool is made of geometry node modifiers, if you are not used to it, you can
 
 It is meant to be used in complementary of the [Blendermania](https://github.com/skyslide22/blendermania-addon) addon. When I will talk about exportation, it refers to Blendermania export module.
 
-## Wiki quick links
+## Quick links
 - [Installation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/1%E2%80%90Installation)
 - Full Guide
 - [Procedural road creation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/3%E2%80%90Procedural-Road-Creation)
