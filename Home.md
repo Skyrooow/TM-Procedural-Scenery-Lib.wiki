@@ -1,8 +1,18 @@
-# Library content
-The blender library contains different assets sorted in the asset catalog as following:
+# Intro
+This tool is made of geometry node modifiers, if you are not used to it, you can read the [introduction page](https://docs.blender.org/manual/en/latest/modeling/modifiers/introduction.html) on blender.org.
+
+It is meant to be used in complementary of the [Blendermania](https://github.com/skyslide22/blendermania-addon) addon. When I will talk about exportation, it refers to Blendermania export module.
+
+## Wiki quick links
+- [Installation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/1%E2%80%90Installation)
+- Full Guide
+- [Procedural road creation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/3%E2%80%90Procedural-Road-Creation)
+
+# Asset catalog
+Assets are sorted in the catalog as following:
 * TM Procedural Scenery
   * Demos
-    * 3 demos of the geometry nodes in use
+    * 4 demos of the geometry nodes in use
   * Landscape grids
     * Placeable grid generators
   * Materials
@@ -19,14 +29,32 @@ The blender library contains different assets sorted in the asset catalog as fol
     * Utils
       * TM_Show_Vertex_Alpha
 
+
 # How to use the modifiers
-To use all the modifiers from the library, you can open a new blender file and go to the asset browser, if you don’t see them, check if node trees are enabled in the filters (top right of the panel):
+
+## From the asset browser
+To use all the modifiers from the library inside your blender project:
+1. Open the asset browser.
+2. Select the correct asset library in the top left drop-down list.
+3. if you don’t see them, check if node trees are enabled in the filters (top right of the panel).
+4. drag & drop any modifier on an existing object in the viewport. It will be added at the end of the modifier stack of the targeted object.
 
 <p align="center">
-  <img width="500" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/03b2abbc-4570-42d0-be95-7cb44aba8370">
+  <img width="500" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/8ae5eba0-613b-4cdf-bec7-9addb5b907fa">
 </p> 
 
-Then just drag & drop any modifier on an existing mesh in the viewport. See [Workflow](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/2%E2%80%90Workflow) to have a better explanation for their application.
+
+## From the modifier panel
+You can also add any modifier directly from the Modifiers panel of an object:
+1. Select an object.
+2. Open its Modifiers panel (in the Properties panel).
+3. Click "Add Modifier".
+4. Find "TM Procedural Scenery" -> "Modifiers".
+5. Select a modifier and it will be added to the modifier stack of the object.
+
+<p align="center">
+  <img width="500" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/b2ca8bcb-483b-4576-b9a2-cf1ebe52592c">
+</p> 
 
 
 
