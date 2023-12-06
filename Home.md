@@ -5,6 +5,7 @@ It is meant to be used in complementary of the [Blendermania](https://github.com
 
 ## Quick links
 - [Installation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/1%E2%80%90Installation)
+- [Guide (WIP)](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/2.0%E2%80%90Guide-(WIP))
 - [Workflow (old)](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/Workflow-(old))
 - [Procedural road creation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/3%E2%80%90Procedural-Road-Creation)
 
