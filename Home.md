@@ -9,7 +9,7 @@ It is meant to be used in complementary of the [Blendermania](https://github.com
 - [Workflow (old)](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/Workflow-(old))
 - [Procedural road creation](https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/wiki/3%E2%80%90Procedural-Road-Creation)
 
-# Asset catalog
+## Asset catalog
 Assets are sorted in the catalog as following:
 * TM Procedural Scenery
   * Demos
