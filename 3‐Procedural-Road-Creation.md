@@ -23,7 +23,7 @@ You can bend the generated road using the “Radius” value of control points:
    - 1   flat road
    - \> 1 convex road (bump)
 
-Don’t go over 2, it would raise the bending propagation along the control poiints.
+Don’t go over 2, it would raise the bending propagation along the control points.
 
 <p align="center">
   <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/0a299d37-ecbb-4fe1-bc4e-d058505e038e">
