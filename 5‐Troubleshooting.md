@@ -1,5 +1,7 @@
 # Understand the route compatibility
 
+The algorythm used to generate the landscape around the route involves some limitations, not every type of route can connect with the landscape. So I made an accessible way to see and understand the route compatibility.
+
 <p align="center">
   <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/f48d0416-3fc0-4ed8-ad04-1d3a9d954ed8">
 </p> 
@@ -15,6 +17,6 @@
 </p> 
 
 Notes :
-- Holes inside the route are allowed, as long as they are not very very tiny.
+- Holes inside the route are allowed, as long as they are not very very tiny (< 0.5).
 - if a section of the route is missing from this view, it's because it is not compatible to join with the landscape. If you think it should be, then it means that this section has a mesh issue like an unwanted vertical face or it overlaps itself somehow.
 
