@@ -1,1 +1,18 @@
-# Troubleshooting
+# Understand the route compatibility
+
+<p align="center">
+  <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/f48d0416-3fc0-4ed8-ad04-1d3a9d954ed8">
+</p> 
+
+**Anything that is not white will not be connected to the landscape, this can be done manually after the modifiers are applied.**
+
+***
+
+# Find mesh issue(s)
+
+<p align="center">
+  <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/a16fdb55-a207-4d8a-aac0-0e33a7de0fa1">
+</p> 
+
+
+
