@@ -4,7 +4,7 @@
   <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/f48d0416-3fc0-4ed8-ad04-1d3a9d954ed8">
 </p> 
 
-**Anything that is not white will not be connected to the landscape, this can be done manually after the modifiers are applied.**
+**Anything that is not white will not be connected to the landscape, but this does not always mean an issue. It can be done manually after the modifiers are applied, when the landscape can be edited in edit mode.**
 
 ***
 
