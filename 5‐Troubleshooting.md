@@ -14,5 +14,5 @@
   <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/a16fdb55-a207-4d8a-aac0-0e33a7de0fa1">
 </p> 
 
-
+Note : if a section of the route is missing from this view, it's because it is not compatible to join with the landscape. If you think it should be, then it means that this section has a mesh issue like an unwanted vertical face or it overlaps itself somehow.
 
