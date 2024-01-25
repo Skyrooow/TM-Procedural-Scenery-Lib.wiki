@@ -17,9 +17,6 @@ Assets are sorted in the catalog as following:
     * 4 demos of the geometry nodes in use
   * Landscape grids
     * Placeable grid generators
-  * Materials
-    * Decohill materials with the same render as in-game (alpha painting)
-    * Road materials used in the demos
   * Modifiers
     * Landscape
       * TM_Disable_Influencer
