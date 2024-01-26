@@ -11,6 +11,7 @@ The algorythm used to generate the landscape around the route involves some limi
 Notes : 
 - These colors can be displayed only in material preview or rendered viewport mode.
 - `Max slope` also modify the way the landscape is influenced, it should not be set much higher than the default value (55°), higher value will make really steep landscape peak, and it cannot go above ~ 80°.
+- There is a clearance area around an incompatibility detection, so for instance, inside a red area, not all the mesh faces are the cause, but it should likely be centered to the area (Depending the faces size it might not look centered).
 
 ***
 
