@@ -9,6 +9,7 @@ The algorythm used to generate the landscape around the route involves some limi
 **Anything that is not white will not be connected to the landscape, but this does not always mean an issue. It can be done manually after the modifiers are applied, when the landscape can be edited in edit mode.**
 
 Notes : 
+- These color can be displayed only in material preview or rendered viewport mode.
 - `Max slope` also modify the way the landscape is influenced, it should not be set much higher than the default value (55°), higher value will make really steep landscape peak, and it cannot go above ~ 80°.
 
 ***
