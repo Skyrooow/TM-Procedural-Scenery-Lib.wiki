@@ -18,7 +18,7 @@ Notes :
 # Find mesh issue(s)
 
 <p align="center">
-  <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/fbc62676-1594-4274-bbe6-2c6511501956">
+  <img width="1000" height="auto" src="https://github.com/Skyrooow/TM-Procedural-Scenery-Lib/assets/151015957/bece0ad4-1bca-46ad-acb2-a815a3c1c836">
 </p> 
 
 Notes :
